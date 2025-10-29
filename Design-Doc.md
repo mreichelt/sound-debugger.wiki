@@ -1,5 +1,3 @@
-# Design Doc
-
 Developers are used to debug apps with their eyes, sometimes analysing thousands of lines of logs.<br>
 But what if you could *hear* what your app is doing? Unlock a totally new way of debugging, by using a powerful sense: your hearing sense!
 
